@@ -4,7 +4,7 @@
 
 <h1 align="center">Velcap</h1>
 
-<p align="center">A light, fast screen recorder for Windows that runs without installation</p>
+<p align="center">A light, fast and free screen recorder for Windows</p>
 
 <p align="center">
   <a href="README.md">한국어</a> · <b>English</b>
@@ -23,12 +23,13 @@
 ## Features
 
 - **Smart area detection** — hover over the screen and Velcap highlights the window, a panel inside an app, or an area inside a web page. Click once to select it, and use the mouse wheel to step out to larger areas or back in.
-- **Record a window, a monitor or any area** — choose resolution, frame rate and quality, and record system sound and your microphone together.
+- **Record a window, the full screen or any area** — choose resolution, frame rate and quality, and record system sound and your microphone together.
+- **Fine-tune the area** — drag its outline to move or resize it, and record, take screenshots or draw from the tool bar right next to it. Areas you used recently can be picked again.
 - **Countdown and auto-stop** — a 3, 2, 1 countdown before recording, and an automatic stop-and-save after a set length or file size.
 - **Compact view while recording** — the window shrinks to what matters and shows the recording state at a glance.
 - **Cursor highlight · click effects · on-screen drawing** — explain as you record with a pen, highlighter, rectangles and arrows.
 - **Lossless trimming** — cut the start and end without re-encoding: same quality, saved in moments.
-- **Screenshots** — save a selected area as PNG and copy it to the clipboard.
+- **Screenshots** — capture the chosen area right away, again and again in the same spot. Saved as PNG and copied to the clipboard.
 - **Webcam** — picture-in-picture, with background blur or removal.
 - **Crash recovery** — if Velcap closes unexpectedly while recording, the recorded part is recovered on the next start.
 - **Korean and English** — follows the Windows display language, or choose it in Settings.
@@ -39,13 +40,21 @@
 
 ## Install
 
-1. Download `Velcap-<version>-win-x64.zip` from [Releases](https://github.com/vel-apps/velcap/releases/latest).
-2. Unzip it anywhere you like (for example `D:\Apps\Velcap`).
-3. Run `Velcap.exe`. Nothing else needs to be installed.
+Download either one from [Releases](https://github.com/vel-apps/velcap/releases/latest). Both share the same settings.
 
-### If Windows shows "Windows protected your PC" on the first run
+**Installer (recommended)** — `Velcap-<version>-setup.exe`
+1. Run the installer and follow the steps. No administrator rights needed.
+2. Start Velcap from the Start menu.
 
-Click <b>[More info] → [Run anyway]</b>. Velcap is a new program that isn't code-signed yet, so Windows asks once.
+When a new version comes out, run its installer to update.
+
+**Portable** — `Velcap-<version>-win-x64-portable.zip`
+1. Unzip it anywhere you like (for example `D:\Apps\Velcap`).
+2. Run `Velcap.exe`. Nothing else needs to be installed.
+
+### If Windows shows "Windows protected your PC"
+
+Click <b>[More info] → [Run anyway]</b>. Velcap is a new program that isn't code-signed yet, so Windows asks once. This can also appear for the installer.
 
 ## Requirements
 
@@ -66,7 +75,7 @@ Click <b>[More info] → [Run anyway]</b>. Velcap is a new program that isn't co
 - Recordings and screenshots are saved to `Videos\Velcap` (changeable in Settings).
 - Language: Settings → Language (Use Windows setting / 한국어 / English).
 - Settings are stored in `%APPDATA%\Velcap`.
-- Uninstall: delete the unzipped folder. To remove the settings too, delete `%APPDATA%\Velcap`.
+- Uninstall: remove Velcap in Settings → Apps (installer), or delete the unzipped folder (portable). Your recordings stay. To remove the settings too, delete `%APPDATA%\Velcap`.
 
 ## Feedback
 
